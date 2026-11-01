@@ -1,0 +1,18 @@
+[project]
+name = "uav-swarm-energy"
+version = "0.1.0"
+description = "Energy management of a UAV agent (story UAVS-19) with unit tests"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
+
+[tool.coverage.run]
+branch = true
+source = ["uav_swarm"]
+
+[tool.coverage.report]
+show_missing = true
+exclude_also = ["\\.\\.\\.$", "class .*\\(Protocol\\):"]

@@ -1,0 +1,50 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\OneDrive - kpi.ua\Documents\GitHub\University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR5\.venv\Scripts\python.exe
+rootdir: D:\OneDrive - kpi.ua\Documents\GitHub\University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR5
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 30 items
+
+tests/test_battery.py::test_new_battery_is_full PASSED                   [  3%]
+tests/test_battery.py::test_consumption_is_proportional_to_distance[0-100.0] PASSED [  6%]
+tests/test_battery.py::test_consumption_is_proportional_to_distance[10-95.0] PASSED [ 10%]
+tests/test_battery.py::test_consumption_is_proportional_to_distance[20-90.0] PASSED [ 13%]
+tests/test_battery.py::test_consumption_is_proportional_to_distance[50-75.0] PASSED [ 16%]
+tests/test_battery.py::test_level_never_drops_below_zero PASSED          [ 20%]
+tests/test_battery.py::test_charge_is_capped_at_capacity PASSED          [ 23%]
+tests/test_battery.py::test_level_outside_range_is_rejected[-5] PASSED   [ 26%]
+tests/test_battery.py::test_level_outside_range_is_rejected[120] PASSED  [ 30%]
+tests/test_battery.py::test_boundary_levels_are_accepted[0] PASSED       [ 33%]
+tests/test_battery.py::test_boundary_levels_are_accepted[100] PASSED     [ 36%]
+tests/test_battery.py::test_negative_distance_is_rejected PASSED         [ 40%]
+tests/test_battery.py::test_default_config_matches_agreed_values PASSED  [ 43%]
+tests/test_battery.py::test_invalid_config_is_rejected[kwargs0-capacity must be positive] PASSED [ 46%]
+tests/test_battery.py::test_invalid_config_is_rejected[kwargs1-consumption_per_unit must be non-negative] PASSED [ 50%]
+tests/test_battery.py::test_invalid_config_is_rejected[kwargs2-return_threshold must be within] PASSED [ 53%]
+tests/test_battery.py::test_invalid_config_is_rejected[kwargs3-charge_rate must be positive] PASSED [ 56%]
+tests/test_battery.py::test_config_is_immutable PASSED                   [ 60%]
+tests/test_energy_manager.py::test_assigning_a_target_starts_the_flight PASSED [ 63%]
+tests/test_energy_manager.py::test_idle_agent_neither_moves_nor_consumes PASSED [ 66%]
+tests/test_energy_manager.py::test_return_threshold_boundary[21.0-State.FLYING] PASSED [ 70%]
+tests/test_energy_manager.py::test_return_threshold_boundary[20.0-State.FLYING] PASSED [ 73%]
+tests/test_energy_manager.py::test_return_threshold_boundary[19.999-State.RETURNING] PASSED [ 76%]
+tests/test_energy_manager.py::test_return_threshold_boundary[19.0-State.RETURNING] PASSED [ 80%]
+tests/test_energy_manager.py::test_low_battery_is_logged_through_spy PASSED [ 83%]
+tests/test_energy_manager.py::test_return_charge_and_resume_cycle PASSED [ 86%]
+tests/test_energy_manager.py::test_new_target_while_returning_does_not_cancel_the_return PASSED [ 90%]
+tests/test_energy_manager.py::test_reaching_the_target_makes_the_agent_idle PASSED [ 93%]
+tests/test_energy_manager.py::test_depleted_battery_stops_the_agent PASSED [ 96%]
+tests/test_energy_manager.py::test_charging_without_a_mission_ends_idle PASSED [100%]
+
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                    Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------
+uav_swarm\__init__.py       0      0      0      0   100%
+uav_swarm\energy.py        95      0     30      0   100%
+-------------------------------------------------------------------
+TOTAL                      95      0     30      0   100%
+Coverage HTML written to dir htmlcov
+============================= 30 passed in 0.18s ==============================
