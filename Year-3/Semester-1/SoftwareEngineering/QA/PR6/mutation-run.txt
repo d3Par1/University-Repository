@@ -1,0 +1,13 @@
+ 1. experiment may have 0 UAVs: 1 - test_uav_count_outside_the_range_is_rejected
+ 2. seed may repeat within an experiment: 2 - test_seed_is_unique_within_an_experiment, test_start_run_with_a_repeated_seed_creates_nothing
+ 3. UAVs are not deleted with their run: 3 - test_deleting_a_run_removes_its_uavs_and_events, test_summary_is_empty_without_finished_runs, test_tables_form_the_master_detail_chain
+ 4. negative battery level of a UAV is accepted: 1 - test_battery_level_outside_0_100_is_rejected
+ 5. success rate uses integer division: 1 - test_success_rate_is_rounded_to_two_digits
+ 6. summary counts failed runs: 1 - test_summary_counts_finished_runs_only
+ 7. finished run can be changed: 2 - test_finished_run_cannot_be_changed, test_run_cannot_be_finished_twice
+ 8. one UAV above the limit is accepted: 1 - test_run_cannot_exceed_its_uav_limit
+ 9. two events at the same step are rejected: 2 - test_depleted_battery_is_journaled, test_events_cannot_go_back_in_time
+10. event at the last allowed step is rejected: 1 - test_event_step_is_limited_by_the_experiment
+11. charging does not restore the battery level: 3 - test_return_and_charge_cycle_is_journaled, test_stored_event_updates_its_uav, test_whole_life_cycle_of_a_run
+12. run may finish one step above the limit: 1 - test_finish_run_checks_the_step_limit
+detected 12 of 12 defects
