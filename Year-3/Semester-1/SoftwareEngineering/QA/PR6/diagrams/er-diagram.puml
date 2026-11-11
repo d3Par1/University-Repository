@@ -1,0 +1,62 @@
+@startuml er-diagram
+!pragma layout smetana
+hide circle
+hide methods
+left to right direction
+skinparam shadowing false
+skinparam dpi 200
+skinparam defaultFontName Arial
+skinparam defaultFontSize 11
+skinparam class {
+    BackgroundColor White
+    BorderColor Black
+    ArrowColor Black
+    HeaderBackgroundColor #E7E6E6
+}
+
+entity "experiment" as experiment {
+    * experiment_id : integer <<PK>>
+    --
+    * name : varchar(100) <<UNIQUE>>
+    * strategy : varchar(10)
+    * uav_count : smallint
+    * max_steps : integer
+    * created_at : timestamptz
+}
+
+entity "run" as run {
+    * run_id : integer <<PK>>
+    --
+    * experiment_id : integer <<FK>>
+    * seed : integer
+    * status : varchar(10)
+    * steps : integer
+    * targets_total : smallint
+    * targets_found : smallint
+    * started_at : timestamptz
+    finished_at : timestamptz
+}
+
+entity "uav" as uav {
+    * uav_id : integer <<PK>>
+    --
+    * run_id : integer <<FK>>
+    * agent_no : smallint
+    * battery_level : numeric(5,2)
+    * recharges : smallint
+    * depleted : boolean
+}
+
+entity "uav_event" as uav_event {
+    * event_id : bigint <<PK>>
+    --
+    * uav_id : integer <<FK>>
+    * step : integer
+    * event_type : varchar(20)
+    battery_level : numeric(5,2)
+}
+
+experiment ||--o{ run : "RESTRICT"
+run ||--o{ uav : "CASCADE"
+uav ||--o{ uav_event : "CASCADE"
+@enduml

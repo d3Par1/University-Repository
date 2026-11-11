@@ -1,0 +1,10 @@
+[project]
+name = "uav-swarm-results-db"
+version = "0.1.0"
+description = "Experiment results database of the UAV swarm model (story UAVS-30) with its tests"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
