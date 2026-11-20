@@ -120,7 +120,7 @@ public static class FacadeDemo
         var order  = new OrderRequest(
             Products:        ["Ноутбук Lenovo", "Миша Logitech", "Чохол"],
             PromoCode:       "SUMMER10",
-            CardNumber:      "4149 4393 1234 5678",
+            CardNumber:      "4111 1111 1111 1111",
             ShippingAddress: "м. Київ, вул. Перемоги, 37",
             CustomerEmail:   "client@kpi.ua");
 

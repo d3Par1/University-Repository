@@ -1,124 +1,193 @@
 # University Repository
 
-> Academic work from the [National Technical University of Ukraine "Igor Sikorsky Kyiv Polytechnic Institute"](https://kpi.ua/)
-> Faculty of Informatics and Computer Science
+Навчальні роботи з [КПІ ім. Ігоря Сікорського](https://kpi.ua/): лабораторні,
+практичні, комп'ютерні практикуми та РГР, упорядковані за роками й семестрами.
 
-`License: Unlicense` | `Year: 2nd` | `Semesters: 1-4`
+*Coursework from Igor Sikorsky Kyiv Polytechnic Institute: source code, reports and tests by year and semester.*
 
----
+> [!NOTE]
+> Роботи викладено як портфоліо. Не здавайте їх як власні: це порушення академічної доброчесності.
 
-## Subjects
+## Зміст
 
-| Subject | Year | Sem | Language | Folder | Status |
-|:--------|:----:|:---:|:---------|:-------|:------:|
-| [OOP](#oop) | 1 | 1 | C, C++ | [Year-1/Semester-1/OOP](Year-1/Semester-1/OOP) | Done |
-| [Crossplatform Programming](#crossplatform-programming) | 1 | 1-2 | Java | [Year-1/.../CrossplatformProgramming](Year-1/Semester-1/CrossplatformProgramming) | Done |
-| [АСПЗ](#аспз-ssa) | 2 | 2 | C | [Year-2/Semester-2/SSA](Year-2/Semester-2/SSA) | In Progress |
-| [Веб-програмування](#веб-програмування-web) | 2 | 2 | HTML/CSS/JS/Node.js | [Year-2/Semester-2/Web](Year-2/Semester-2/Web) | In Progress |
-| [ООА](#ооа-ooa) | 2 | 2 | C# | [Year-2/Semester-2/OOA](Year-2/Semester-2/OOA) | In Progress |
-| [Компоненти ПІ](#компоненти-пі-se) | 2 | 2 | - | [Year-2/.../SoftwareEngineering](Year-2/Semester-2/SoftwareEngineering) | In Progress |
-
----
-
-## Year 1
-
-### OOP
-> Object-Oriented Programming - **C, C++**
-
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Лабораторні (C++) | [Cpp/LR](Year-1/Semester-1/OOP/Cpp/LR) | 14 |
-| Самостійна робота | [Cpp/IW](Year-1/Semester-1/OOP/Cpp/IW) | 2 |
-| Лабораторні (C) | [C/LR](Year-1/Semester-1/OOP/C/LR) | 4 |
-
-### Crossplatform Programming
-> Кросплатформне програмування - **Java**
-
-**Semester 1**
-
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Лабораторні | [LR](Year-1/Semester-1/CrossplatformProgramming/LR) | 4 |
-| РГР | [RGR](Year-1/Semester-1/CrossplatformProgramming/RGR) | 1 |
-
-**Semester 2**
-
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Лабораторні | [LR](Year-1/Semester-2/CrossplatformProgramming/LR) | 4 |
-| Домашні завдання | [HW](Year-1/Semester-2/CrossplatformProgramming/HW) | 7 |
+| Рік · сем. | Дисципліна | Стек | Роботи |
+|:---:|:---|:---|:---|
+| 1 · 1 | [ООП](#ооп) | C, C++ | ЛР1–ЛР14, СР |
+| 1 · 1–2 | [Кросплатформне програмування](#кросплатформне-програмування) | Java | ЛР, РГР, ДЗ1–ДЗ7 |
+| 2 · 2 | [АСПЗ](#аспз) | C, Linux | ЛР1–ЛР11 |
+| 2 · 2 | [Основи веб-програмування](#основи-веб-програмування) | HTML, CSS, JS, Node.js | ПР1–ПР6 |
+| 2 · 2 | [ООА та конструювання ПС](#ооа-та-конструювання-пс) | C#, .NET | ЛР1–ЛР4 |
+| 3 · 1 | [Основи розробки трансляторів](#основи-розробки-трансляторів) | Python | РГР1, КП1–КП4 |
+| 3 · 1 | [Технології DevOps](#технології-devops) | Docker, Terraform, GitHub Actions | ЛР1–ЛР2 |
+| 3 · 1 | [Якість та тестування ПЗ](#якість-та-тестування-пз) | Jira, Python, pytest, SQL | ПР1–ПР6 |
 
 ---
 
-## Year 2
+## Рік 1 · 2024–2025
 
-### АСПЗ (SSA)
-> Архітектура системного програмного забезпечення - **C**
+### ООП
 
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Лабораторні | [LR](Year-2/Semester-2/SSA/LR) | 5 |
+Об'єктно-орієнтоване програмування · **C, C++** · семестр 1
 
-### Веб-програмування (Web)
-> Основи Веб-програмування - **HTML/CSS/JS/Node.js**
+| Роботи | Папка |
+|:---|:---|
+| ЛР1–ЛР14 (C++) | [OOP/Cpp/LR](Year-1/Semester-1/OOP/Cpp/LR) |
+| Самостійна робота (C++) | [OOP/Cpp/IW](Year-1/Semester-1/OOP/Cpp/IW) |
+| ЛР1, ЛР12–ЛР14 (C) | [OOP/C/LR](Year-1/Semester-1/OOP/C/LR) |
 
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Практичні | [PR](Year-2/Semester-2/Web/PR) | 1 |
-| Курсова робота | [CW](Year-2/Semester-2/Web/CW) | - |
+### Кросплатформне програмування
 
-### ООА (OOA)
-> Об'єктно-орієнтований аналіз та конструювання ПС - **C#**
+**Java** · семестри 1–2
 
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Лабораторні | [LR](Year-2/Semester-2/OOA/LR) | 2 |
-
-### Компоненти ПІ (SE)
-> Компоненти програмної інженерії. Архітектура ПЗ
-
-| Type | Path | Count |
-|:-----|:-----|:-----:|
-| Практичні | [PR](Year-2/Semester-2/SoftwareEngineering/PR) | - |
+| Роботи | Папка |
+|:---|:---|
+| ЛР1–ЛР4, РГР (семестр 1) | [Semester-1/CrossplatformProgramming](Year-1/Semester-1/CrossplatformProgramming) |
+| ЛР1–ЛР4, ДЗ1–ДЗ7 (семестр 2) | [Semester-2/CrossplatformProgramming](Year-1/Semester-2/CrossplatformProgramming) |
 
 ---
 
-## Structure
+## Рік 2 · 2025–2026
+
+### АСПЗ
+
+Архітектура системного програмного забезпечення · **C, Linux** · семестр 2.
+У кожній ЛР є звіт `README.md` зі скріншотами та `Makefile` (`make` у папці ЛР збирає всі задачі).
+
+| ЛР | Тема |
+|:---|:---|
+| [ЛР1](Year-2/Semester-2/SSA/LR/LR1) | Основи C у Linux: компілятори, бібліотеки, збирання |
+| [ЛР2](Year-2/Semester-2/SSA/LR/LR2) | Структура ELF і сегменти пам'яті процесу |
+| [ЛР3](Year-2/Semester-2/SSA/LR/LR3) | Обмеження ресурсів процесів |
+| [ЛР4](Year-2/Semester-2/SSA/LR/LR4) | Динамічне виділення пам'яті |
+| [ЛР5](Year-2/Semester-2/SSA/LR/LR5) | Типові помилки роботи з пам'яттю |
+| [ЛР6](Year-2/Semester-2/SSA/LR/LR6) | Налагодження пам'яті, власний простий налагоджувач |
+| [ЛР7](Year-2/Semester-2/SSA/LR/LR7) | Процеси й файлова система |
+| [ЛР8](Year-2/Semester-2/SSA/LR/LR8) | Системні виклики: файли, `fork()`, `lseek()` |
+| [ЛР9](Year-2/Semester-2/SSA/LR/LR9) | Користувачі, групи, права доступу |
+| [ЛР10](Year-2/Semester-2/SSA/LR/LR10) | Процеси: `fork()`, `exec*()`, `wait()` |
+| [ЛР11](Year-2/Semester-2/SSA/LR/LR11) | POSIX-сигнали |
+
+### Основи веб-програмування
+
+**HTML, CSS, JavaScript, Node.js** · семестр 2. Звіт до кожної ПР лежить у її папці.
+ПР3–ПР6 запускаються командами `npm install` і `npm start`.
+
+| ПР | Тема |
+|:---|:---|
+| [ПР1](Year-2/Semester-2/Web/PR/PR1) | HTML та CSS |
+| [ПР2](Year-2/Semester-2/Web/PR/PR2) | JavaScript: динамічний контент |
+| [ПР3](Year-2/Semester-2/Web/PR/PR3) | HTML-форми та серверна обробка (Express) |
+| [ПР4](Year-2/Semester-2/Web/PR/PR4) | REST API (Express) |
+| [ПР5](Year-2/Semester-2/Web/PR/PR5) | Моніторинг у реальному часі (REST + WebSocket) |
+| [ПР6](Year-2/Semester-2/Web/PR/PR6) | Захищений портал: автентифікація, ролі, CSRF |
+
+### ООА та конструювання ПС
+
+Об'єктно-орієнтований аналіз та конструювання програмних систем · **C#, .NET** · семестр 2.
+Кожне завдання — окремий проєкт: `dotnet run --project <папка завдання>`.
+
+| ЛР | Тема |
+|:---|:---|
+| [ЛР1](Year-2/Semester-2/OOA/LR/LR1) | Принципи SOLID |
+| [ЛР2](Year-2/Semester-2/OOA/LR/LR2) | Породжувальні патерни |
+| [ЛР3](Year-2/Semester-2/OOA/LR/LR3) | Структурні патерни |
+| [ЛР4](Year-2/Semester-2/OOA/LR/LR4) | Поведінкові патерни |
+
+---
+
+## Рік 3 · 2026–2027
+
+### Основи розробки трансляторів
+
+**Python** · семестр 1. Спільна мова **Krok** (мова-прототип — Go), від специфікації до трансляції.
+Тести кожного КП: `python tests/run_tests.py` у його папці. КП4 потребує `PSM.py` з матеріалів курсу
+(не публікується).
+
+| Робота | Тема |
+|:---|:---|
+| [РГР1](Year-3/Semester-1/Compilers/RGR/RGR1) | Специфікація мови Krok: граматика (РБНФ), діаграми Вірта, приклади |
+| [КП1](Year-3/Semester-1/Compilers/KP/KP1) | Лексичний аналізатор |
+| [КП2](Year-3/Semester-1/Compilers/KP/KP2) | Синтаксичний аналізатор |
+| [КП3](Year-3/Semester-1/Compilers/KP/KP3) | Семантичний аналізатор |
+| [КП4](Year-3/Semester-1/Compilers/KP/KP4) | Трансляція у ПОЛІЗ для стекової машини PSM |
+
+### Технології DevOps
+
+**Git, Docker, Terraform, GitHub Actions** · семестр 1. Опис і команди запуску — у
+[README лабораторних](Year-3/Semester-1/DevOps/README.md).
+
+| ЛР | Тема |
+|:---|:---|
+| [ЛР1](Year-3/Semester-1/DevOps) | Git (конфлікт злиття), Docker, Terraform, GitHub Actions |
+| [ЛР2](Year-3/Semester-1/DevOps/lab2-docker) | Багатоетапний Docker-образ, Compose, публікація в GHCR |
+
+### Якість та тестування ПЗ
+
+Компоненти програмної інженерії, ч. 4 · **Jira, Python, pytest, SQL** · семестр 1.
+Командний проєкт у Jira. Тести ПР5–ПР6: `pip install -r requirements-dev.txt`, потім `pytest`.
+
+| ПР | Тема |
+|:---|:---|
+| [ПР1](Year-3/Semester-1/SoftwareEngineering/QA/PR1) | Система управління розробкою як інструмент управління якістю |
+| [ПР2](Year-3/Semester-1/SoftwareEngineering/QA/PR2) | Тест-план |
+| [ПР3](Year-3/Semester-1/SoftwareEngineering/QA/PR3) | Тест-кейси та чек-листи |
+| [ПР4](Year-3/Semester-1/SoftwareEngineering/QA/PR4) | Звіт про дефект (Bug Report) |
+| [ПР5](Year-3/Semester-1/SoftwareEngineering/QA/PR5) | Модульне тестування |
+| [ПР6](Year-3/Semester-1/SoftwareEngineering/QA/PR6) | Інтеграційне тестування та тестування бази даних |
+
+---
+
+## Структура
 
 ```
 University-Repository/
 ├── Year-1/
 │   ├── Semester-1/
-│   │   ├── OOP/                    C, C++
-│   │   │   ├── Cpp/LR/LR1-LR14   14 лабораторних
-│   │   │   ├── Cpp/IW/            самостійна робота
-│   │   │   └── C/LR/              лабораторні на C
+│   │   ├── OOP/                        C, C++
 │   │   └── CrossplatformProgramming/   Java
-│   │       ├── LR/LR1-LR4        4 лабораторні
-│   │       └── RGR/               РГР
 │   └── Semester-2/
 │       └── CrossplatformProgramming/   Java
-│           ├── LR/LR1-LR4        4 лабораторні
-│           └── HW/HW1-HW7        7 домашніх
 ├── Year-2/
+│   ├── Semester-1/
 │   └── Semester-2/
-│       ├── SSA/LR/LR1-LR5        АСПЗ (C)
-│       ├── Web/PR/, Web/CW/       Веб (HTML/CSS/JS)
-│       ├── OOA/LR/               ООА (C#)
-│       └── SoftwareEngineering/PR/ Компоненти ПІ
+│       ├── SSA/LR/                     C, Linux
+│       ├── Web/PR/                     HTML, CSS, JS, Node.js
+│       └── OOA/LR/                     C#
 ├── Year-3/
+│   ├── Semester-1/
+│   │   ├── Compilers/                  Python
+│   │   ├── DevOps/                     Docker, Terraform, CI
+│   │   └── SoftwareEngineering/QA/     Jira, pytest, SQL
+│   └── Semester-2/
 └── Year-4/
 ```
 
----
+Кожна робота — окрема папка (`LR1/`, `PR1/`, `KP1/` …) з кодом, звітом (`.docx`/`.pdf` або `README.md`)
+і, де потрібно, тестами та даними.
 
-## Abbreviations
+## Скорочення
 
-| Code | Full Name | Повна назва |
-|:----:|:----------|:------------|
-| **LR** | Lab work | Лабораторна робота |
-| **HW** | Homework | Домашня робота |
-| **IW** | Individual work | Самостійна робота |
-| **RGR** | Calculation-graphic work | Розрахунково-графічна робота |
-| **PR** | Practical work | Практична робота |
-| **CW** | Coursework | Курсова робота |
+| Скорочення | Папка | Повна назва |
+|:---:|:---:|:---|
+| ЛР | `LR` | Лабораторна робота |
+| ПР | `PR` | Практична робота |
+| КП | `KP` | Комп'ютерний практикум |
+| РГР | `RGR` | Розрахунково-графічна робота |
+| ДЗ | `HW` | Домашнє завдання |
+| СР | `IW` | Самостійна робота |
+
+## Інші репозиторії
+
+| Репозиторій | Що там |
+|:---|:---|
+| [Course-work](https://github.com/d3Par1/Course-work) | Курсова робота, 1 курс (C++) |
+| [CourseworkBD](https://github.com/d3Par1/CourseworkBD) | Курсова робота з баз даних (Python) |
+| [Coursework_Web](https://github.com/d3Par1/Coursework_Web) | Курсова з веб-програмування: менеджер особистих фінансів |
+| [ssa-mini-project](https://github.com/d3Par1/ssa-mini-project) | Мініпроєкт з АСПЗ |
+| [devops-lab1](https://github.com/d3Par1/devops-lab1) | Лабораторні з DevOps із робочим CI |
+
+## Що сюди не потрапляє
+
+Див. [.gitignore](.gitignore): скомпільовані файли, залежності (`node_modules/`, `.venv/`), налаштування IDE,
+секрети (`.env`), локальні допоміжні скрипти (збирання звітів, скріншоти, автоматизація Jira) та матеріали
+викладачів.

@@ -1,109 +1,155 @@
-# === Claude Code ===
-.claude/
+# University-Repository
+# The repo holds only sources, reports and task data. Everything below is generated,
+# machine-specific, private, or a local helper tool that stays on disk but not on GitHub.
+# Git applies the LAST matching rule, so the order of the sections matters.
 
-# === IDE / Editor ===
-.idea/
-.vscode/
-*.iml
-*.ipr
-*.iws
-.project
-.classpath
-.settings/
+# ---------------------------------------------------------------------------
+# 1. SSA (Linux C labs): binaries are built without an extension.
+#    Inside SSA/LR keep folders, files that have an extension, and Makefiles.
+#    Must stay first: the rules further down re-ignore *.o, *.swp, tools, etc.
+# ---------------------------------------------------------------------------
+Year-2/Semester-2/SSA/LR/**/*
+!Year-2/Semester-2/SSA/LR/**/
+!Year-2/Semester-2/SSA/LR/**/*.*
+!Year-2/Semester-2/SSA/LR/**/Makefile
 
-# === Build artifacts ===
-# C/C++
-*.o
-*.obj
-*.slo
-*.lo
-*.d
-*.gch
-*.pch
+# ---------------------------------------------------------------------------
+# 2. Compiled binaries and objects
+# ---------------------------------------------------------------------------
+# Year-1 C/C++: MinGW names the output after the source (Lr11.1.cpp -> Lr11.1, no .exe)
+Year-1/**/[Ll][Rr]*.[0-9]
+Year-1/**/[Ll][Rr]*.[0-9][0-9]
 *.exe
 *.out
 *.app
-*.so
-*.dylib
-*.dll
-*.lai
-*.la
+*.o
+*.obj
 *.a
 *.lib
-cmake-build-*/
-build/
-
-# Linux ELF executables (no extension) in SSA lab directories
-Year-2/Semester-2/SSA/LR/**/task*_*
-Year-2/Semester-2/SSA/LR/**/last
-Year-2/Semester-2/SSA/LR/**/my_program
-Year-2/Semester-2/SSA/LR/**/malloc_wrapper
-Year-2/Semester-2/SSA/LR/**/perf_limit
-Year-2/Semester-2/SSA/LR/**/dice_sim
-Year-2/Semester-2/SSA/LR/**/lottery
-Year-2/Semester-2/SSA/LR/**/filecopy
-Year-2/Semester-2/SSA/LR/**/stack_limit
-Year-2/Semester-2/SSA/LR/**/ulimit_fsize
-Year-2/Semester-2/SSA/LR/**/segments_bench
-Year-2/Semester-2/SSA/LR/**/hello
-Year-2/Semester-2/SSA/LR/**/debugger
-Year-2/Semester-2/SSA/LR/LR6/variant15/target
-Year-2/Semester-2/SSA/LR/**/dir_tree
-Year-2/Semester-2/SSA/LR/**/atomic_swap
-Year-2/Semester-2/SSA/LR/**/cmd_logger
-Year-2/Semester-2/SSA/LR/**/wait_order
-Year-2/Semester-2/SSA/LR/**/signal_timeline
-# LR11 binaries
-Year-2/Semester-2/SSA/LR/**/sigsegv_handler
-Year-2/Semester-2/SSA/LR/**/sigaction_basics
-Year-2/Semester-2/SSA/LR/**/sigqueue_data
-Year-2/Semester-2/SSA/LR/**/signalfd_poll
-Year-2/Semester-2/SSA/LR/**/sigsuspend_mask
-# LR10 binaries
-Year-2/Semester-2/SSA/LR/**/global_after_fork
-Year-2/Semester-2/SSA/LR/**/pid_ppid
-Year-2/Semester-2/SSA/LR/**/exit_code
-Year-2/Semester-2/SSA/LR/**/loop_5_children
-Year-2/Semester-2/SSA/LR/**/execlp_ls
-Year-2/Semester-2/SSA/LR/**/process_tree
-Year-2/Semester-2/SSA/LR/**/sigchld_handler
-# LR9 binaries
-Year-2/Semester-2/SSA/LR/**/users
-Year-2/Semester-2/SSA/LR/**/sudo_shadow
-Year-2/Semester-2/SSA/LR/**/root_copy
-Year-2/Semester-2/SSA/LR/**/whoami_id
-Year-2/Semester-2/SSA/LR/**/chmod_check
-Year-2/Semester-2/SSA/LR/**/ls_dirs
-# LR8 binaries
-Year-2/Semester-2/SSA/LR/**/partial_write
-Year-2/Semester-2/SSA/LR/**/lseek_read
-Year-2/Semester-2/SSA/LR/**/qsort_worst
-Year-2/Semester-2/SSA/LR/**/fork_pid
-# LR7 binaries
-Year-2/Semester-2/SSA/LR/**/popen_who
-Year-2/Semester-2/SSA/LR/**/my_ls
-Year-2/Semester-2/SSA/LR/**/my_grep
-Year-2/Semester-2/SSA/LR/**/my_more
-Year-2/Semester-2/SSA/LR/**/recursive_ls
-Year-2/Semester-2/SSA/LR/**/subdirs_sorted
-Year-2/Semester-2/SSA/LR/**/grant_read
-Year-2/Semester-2/SSA/LR/**/delete_prompt
-Year-2/Semester-2/SSA/LR/**/timer_ms
-Year-2/Semester-2/SSA/LR/**/random_floats
-
-# Java
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.gch
+*.pch
 *.class
-out/
-production/
+*.jar
+*.pyc
+
+# ---------------------------------------------------------------------------
+# 3. Build output and dependencies
+# ---------------------------------------------------------------------------
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+build/
+bin/
+obj/
+out/production/
 target/
+node_modules/
+dist/
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.log
 
-# === OS files ===
-.DS_Store
-Thumbs.db
-Desktop.ini
+# ---------------------------------------------------------------------------
+# 4. Secrets and private data
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+*signature*.png
+*підпис*
 
-# === Temp files ===
+# ---------------------------------------------------------------------------
+# 5. AI assistants and personal workspace
+# ---------------------------------------------------------------------------
+.claude/
+CLAUDE.md
+.planning/
+.cursor/
+.aider*
+.playwright-mcp/
+tmpclaude-*
+
+# ---------------------------------------------------------------------------
+# 6. Local helper tools: report builders, screenshots, Jira automation, audits.
+#    Not part of the answers; some read local folders or a logged-in browser session.
+# ---------------------------------------------------------------------------
+# report builders (python-docx, Word COM, PDF export)
+build_report.py
+build-protocol.py
+build-testplan.py
+build-xlsx.py
+build-docx.js
+build-docx.ps1
+export-pdf.ps1
+make_diagram.py
+title-template.docx
+Year-3/Semester-1/Compilers/RGR/RGR1/tools/build_spec.py
+Year-3/Semester-1/Compilers/RGR/RGR1/tools/build_stage.py
+Year-3/Semester-1/Compilers/RGR/RGR1/tools/export_visualizer.py
+Year-3/Semester-1/Compilers/RGR/RGR1/tools/finalize.ps1
+Year-3/Semester-1/Compilers/RGR/RGR1/tools/gen_diagrams.py
+Year-3/Semester-1/Compilers/RGR/RGR1/tools/verify_doc.py
+zvit-temp.html
+*_preview.pdf
+# headless-browser screenshot helpers
+take-screenshots.js
+take-test-shot.js
+take-disconnect-shot.js
+preview-pages.js
+# Jira automation and its input data
+jira-seed.js
+build-seed.js
+seed.run.js
+Year-3/Semester-1/SoftwareEngineering/QA/PR1/backlog.json
+Year-3/Semester-1/SoftwareEngineering/QA/PR4/bugs.json
+# self-audits and personal working notes
+audit.py
+AUDIT.md
+ARTEM-TASKS.md
+CHECKLIST.md
+# local build environment for the SSA labs
+Year-2/Semester-2/SSA/LR/Dockerfile
+Year-2/Semester-2/SSA/LR/build_all.sh
+
+# ---------------------------------------------------------------------------
+# 7. IDE, editor and OS files
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+.vs/
+*.iml
+*.ipr
+*.iws
+*.user
+*.suo
+.project
+.classpath
+.settings/
 *.swp
 *.swo
 *~
-tmpclaude-*
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini

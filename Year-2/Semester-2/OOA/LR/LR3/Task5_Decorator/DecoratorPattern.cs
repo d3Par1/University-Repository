@@ -120,7 +120,7 @@ public static class DecoratorDemo
                             new PlainDocument("contract.docx"),
                             "КОНФІДЕНЦІЙНО")),
                     key: "AES-256"),
-                user: "d3Par1@kpi.ua");
+                user: "student@example.com");
 
         Console.WriteLine($"  >> {doc2.Describe()}:");
         _ = doc2.Process(content);

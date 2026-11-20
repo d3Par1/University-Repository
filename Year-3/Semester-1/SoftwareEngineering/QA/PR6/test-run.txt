@@ -1,7 +1,7 @@
 ============================= test session starts =============================
-platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\OneDrive - kpi.ua\Documents\GitHub\University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR6\.venv\Scripts\python.exe
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- .venv\Scripts\python.exe
 cachedir: .pytest_cache
-rootdir: D:\OneDrive - kpi.ua\Documents\GitHub\University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR6
+rootdir: Year-3\Semester-1\SoftwareEngineering\QA\PR6
 configfile: pyproject.toml
 testpaths: tests
 collecting ... collected 81 items

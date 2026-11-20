@@ -24,7 +24,7 @@ ARG APP_VERSION=dev
 LABEL org.opencontainers.image.title="hello-devops" \
       org.opencontainers.image.description="Hello, DevOps World! static page (DevOps lab 2)" \
       org.opencontainers.image.version="${APP_VERSION}" \
-      org.opencontainers.image.authors="d3Par1 <193163764+d3Par1@users.noreply.github.com>" \
+      org.opencontainers.image.authors="d3Par1 (https://github.com/d3Par1)" \
       org.opencontainers.image.source="https://github.com/d3Par1/devops-lab1"
 
 # Конфігурація середовища за замовчуванням; перевизначається під час запуску (-e)

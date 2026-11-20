@@ -80,8 +80,8 @@ public static class StrategyDemo
 
         IPaymentStrategy[] strategies =
         [
-            new PayPalStrategy    ("nazar@kpi.ua"),
-            new CreditCardStrategy("4149 4393 1234 5678", "d3Par1 N."),
+            new PayPalStrategy    ("student@example.com"),
+            new CreditCardStrategy("4111 1111 1111 1111", "TEST STUDENT"),
             new CryptoStrategy    ("0xC4F3B4B3D1FFAA2B3E", "ETH"),
         ];
 

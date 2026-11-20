@@ -7,8 +7,7 @@
     "start": "node --no-warnings server.js",
     "dev": "nodemon --no-warnings server.js",
     "test": "node --no-warnings test-api.js",
-    "seed": "node --no-warnings seed.js",
-    "screenshots": "node --no-warnings take-screenshots.js"
+    "seed": "node --no-warnings seed.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
@@ -24,7 +23,6 @@
     "passport-local": "^1.0.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.7",
-    "puppeteer-core": "^24.42.0"
+    "nodemon": "^3.1.7"
   }
 }

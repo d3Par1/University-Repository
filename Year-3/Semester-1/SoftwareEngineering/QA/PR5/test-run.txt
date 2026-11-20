@@ -1,6 +1,6 @@
 ============================= test session starts =============================
-platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\OneDrive - kpi.ua\Documents\GitHub\University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR5\.venv\Scripts\python.exe
-rootdir: D:\OneDrive - kpi.ua\Documents\GitHub\University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR5
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- .venv\Scripts\python.exe
+rootdir: Year-3\Semester-1\SoftwareEngineering\QA\PR5
 configfile: pyproject.toml
 testpaths: tests
 plugins: cov-7.1.0

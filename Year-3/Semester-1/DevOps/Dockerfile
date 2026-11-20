@@ -3,7 +3,7 @@
 FROM nginx:1.30.6-alpine
 
 LABEL org.opencontainers.image.title="DevOps Pipeline Demo" \
-      org.opencontainers.image.authors="d3Par1 <193163764+d3Par1@users.noreply.github.com>" \
+      org.opencontainers.image.authors="d3Par1 (https://github.com/d3Par1)" \
       org.opencontainers.image.source="https://github.com/d3Par1/devops-lab1"
 
 COPY index.html /usr/share/nginx/html/index.html

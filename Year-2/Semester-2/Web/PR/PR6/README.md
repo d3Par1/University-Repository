@@ -67,15 +67,13 @@ PR6/
 ├── simulator.js                 — тік 5с, наближає current_temp до target
 ├── seed.js                      — посів демо-даних
 ├── test-api.js                  — автотести 26 сценаріїв безпеки
-├── take-screenshots.js          — Puppeteer-core
 ├── config/passport.js           — LocalStrategy + bcrypt + lockout
 ├── routes/auth.js               — register, login, logout, verify
 ├── routes/api.js                — /api/* з RBAC + ownership
 ├── middleware/auth.js           — isAuthenticated, hasRole, ownsApartment
 ├── views/                       — EJS-шаблони (login, register, dashboard)
 ├── public/                      — styles.css, login.js, register.js, dashboard.js
-├── data/heatpump.db             — SQLite БД
-├── screenshots/                 — скріншоти роботи додатку
+├── data/heatpump.db             — SQLite БД (створюється під час запуску)
 ├── ZVIT_PR6.md                  — повний звіт
 └── README.md
 ```
