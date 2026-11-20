@@ -60,6 +60,10 @@ htmlcov/
 *.tfstate
 *.tfstate.*
 *.log
+# runtime SQLite databases (Web PR6 creates data/heatpump.db and sessions.db on start)
+*.db
+*.db-shm
+*.db-wal
 
 # ---------------------------------------------------------------------------
 # 4. Secrets and private data
@@ -112,6 +116,8 @@ Year-3/Semester-1/Compilers/RGR/RGR1/tools/gen_diagrams.py
 Year-3/Semester-1/Compilers/RGR/RGR1/tools/verify_doc.py
 zvit-temp.html
 *_preview.pdf
+_preview_*.png
+Year-2/Semester-2/Web/PR/PR6/screenshots/test-output.txt
 # headless-browser screenshot helpers
 take-screenshots.js
 take-test-shot.js
@@ -131,6 +137,8 @@ CHECKLIST.md
 # local build environment for the SSA labs
 Year-2/Semester-2/SSA/LR/Dockerfile
 Year-2/Semester-2/SSA/LR/build_all.sh
+# lecturer's course files: needed locally (KP4 tests import PSM.py), not ours to publish
+PSM.py
 
 # ---------------------------------------------------------------------------
 # 7. IDE, editor and OS files
