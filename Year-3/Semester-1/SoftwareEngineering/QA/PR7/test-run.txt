@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR7\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: University-Repository\Year-3\Semester-1\SoftwareEngineering\QA\PR7
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.8, playwright-0.10.0
+collecting ... collected 3 items
+
+tests/test_mission_map.py::test_map_shows_every_object_type_with_its_own_marker[chromium] PASSED [ 33%]
+tests/test_mission_map.py::test_step_button_advances_the_model_by_one_step[chromium] PASSED [ 66%]
+tests/test_mission_map.py::test_play_pause_and_reset_with_another_seed[chromium] PASSED [100%]
+
+============================== 3 passed in 8.50s ==============================

@@ -1,0 +1,5 @@
+mesa[viz]>=3.5
+networkx
+altair
+pytest>=8
+pytest-playwright>=0.6

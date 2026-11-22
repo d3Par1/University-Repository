@@ -1,0 +1,10 @@
+[project]
+name = "uav-swarm-web-ui"
+version = "0.1.0"
+description = "Browser map of the UAV swarm model (story UAVS-27) and its Playwright UI tests"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --browser chromium"
