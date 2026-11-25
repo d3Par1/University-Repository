@@ -137,8 +137,11 @@ CHECKLIST.md
 # local build environment for the SSA labs
 Year-2/Semester-2/SSA/LR/Dockerfile
 Year-2/Semester-2/SSA/LR/build_all.sh
-# lecturer's course files: needed locally (KP4 tests import PSM.py), not ours to publish
+# lecturer's course files: needed locally (KP4 tests import PSM.py, the KP5 translator reads the CLR templates),
+# not ours to publish
 PSM.py
+clr_module.template
+clr_function_def.template
 
 # ---------------------------------------------------------------------------
 # 7. IDE, editor and OS files

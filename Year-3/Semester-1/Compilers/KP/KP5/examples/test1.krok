@@ -1,0 +1,20 @@
+// Програма test1.my_lang з матеріалів до роботи КП 5, записана мовою Krok
+package main
+
+import "fmt"
+
+func main() {
+	var x, a, c12 int
+	var y float
+	a = 1
+	c12 = 2
+	if a > c12 {
+		x = (10 + 2) / (3 + 2)
+	} else {
+		y = 100.1
+	}
+	fmt.Println("x =", x)
+	fmt.Println("a =", a)
+	fmt.Println("c12 =", c12)
+	fmt.Println("y =", y)
+}
