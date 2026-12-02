@@ -1,0 +1,9 @@
+package main
+
+import "fmt"
+
+func main() {
+	var n int = 5
+	s := "кроків: " + n
+	fmt.Println(s)
+}

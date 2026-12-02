@@ -1,0 +1,24 @@
+// Решето Ератосфена: програма без функцій, крім main
+package main
+
+import "fmt"
+
+const N = 50
+
+func main() {
+	var n int
+	fmt.Scan(&n)
+	var composite [N + 1]bool
+	count := 0
+	for i := 2; i <= n; i++ {
+		if !composite[i] {
+			fmt.Print(i, " ")
+			count++
+			for j := i * i; j <= n; j = j + i {
+				composite[j] = true
+			}
+		}
+	}
+	fmt.Println()
+	fmt.Println("простих чисел:", count)
+}
