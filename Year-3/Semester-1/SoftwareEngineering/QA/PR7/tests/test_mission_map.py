@@ -31,16 +31,26 @@ def test_map_shows_every_object_type_with_its_own_marker(map_page: Page):
     expect(page.locator(".no-fly-zone")).to_have_count(1)
     expect(page.locator("#base")).to_be_visible()                           # id
 
-    # different object types are drawn with different shapes or colours
-    shapes = {name: (loc.evaluate("e => e.tagName"), loc.evaluate("e => getComputedStyle(e).fill"))
-              for name, loc in [("drone", drones.first.locator(".drone-body")),
-                                ("target", targets.first), ("base", page.locator("#base")),
-                                ("obstacle", obstacles.first),
-                                ("no-fly", page.locator(".no-fly-zone"))]}
-    assert len(set(shapes.values())) == len(shapes), shapes
+    # every object of a type has the marker of its type, and no two types share a marker
+    look = "es => es.map(e => [e.tagName, getComputedStyle(e).fill, getComputedStyle(e).stroke].join())"
+    markers = {}
+    for name, objects, count in [("drone", drones.locator(".drone-body"), 4), ("target", targets, 6),
+                                 ("obstacle", obstacles, 2), ("no-fly", page.locator(".no-fly-zone"), 1),
+                                 ("base", page.locator("#base"), 1)]:
+        looks = objects.evaluate_all(look)
+        assert len(looks) == count
+        assert len(set(looks)) == 1, f"{name}: objects of one type look different: {looks}"
+        markers[name] = looks[0]
+    assert len(set(markers.values())) == len(markers), markers
 
-    expect(targets.first).to_have_attribute("data-found", "false")
-    expect(drones.first.locator(".drone-body")).to_have_css("fill", "rgb(73, 80, 87)")   # IDLE
+    for drone in drones.all():                                              # each drone is IDLE
+        expect(drone).to_have_attribute("data-state", "IDLE")
+        expect(drone.locator(".drone-body")).to_have_css("fill", "rgb(73, 80, 87)")
+    for target in targets.all():                                            # no target is found yet
+        expect(target).to_have_attribute("data-found", "false")
+        expect(target).to_have_css("stroke", "rgb(221, 34, 34)")
+    for obstacle in obstacles.all():
+        expect(obstacle).to_have_css("fill", "rgb(154, 163, 173)")
     expect(page.get_by_text(re.compile(r"Знайдено цілей: 0 з 6"))).to_be_visible()      # text
     expect(page.locator("#legend li")).to_have_count(5)
 

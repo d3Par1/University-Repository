@@ -1,4 +1,4 @@
-(node:52344) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(node:83216) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
 (Use `node --trace-deprecation ...` to show where the warning was created)
 newman
 
@@ -6,7 +6,7 @@ UAV Swarm Experiments API
 
 □ 1. Сервіс і автентифікація
 └ Стан сервісу
-  GET http://127.0.0.1:8000/health [200 OK, 176B, 14ms]
+  GET http://127.0.0.1:8000/health [200 OK, 176B, 43ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 200
@@ -15,7 +15,7 @@ UAV Swarm Experiments API
   √  Значення: status = ok
 
 └ Вхід із неправильним паролем
-  POST http://127.0.0.1:8000/auth/token [401 Unauthorized, 194B, 2ms]
+  POST http://127.0.0.1:8000/auth/token [401 Unauthorized, 194B, 4ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 401
@@ -42,7 +42,7 @@ UAV Swarm Experiments API
   √  Значення збігаються з тілом запиту
 
 └ Отримати створений експеримент
-  GET http://127.0.0.1:8000/experiments/4 [200 OK, 365B, 3ms]
+  GET http://127.0.0.1:8000/experiments/1 [200 OK, 365B, 3ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 200
@@ -50,7 +50,7 @@ UAV Swarm Experiments API
   √  Це той самий експеримент
 
 └ Замінити експеримент (PUT)
-  PUT http://127.0.0.1:8000/experiments/4 [200 OK, 365B, 2ms]
+  PUT http://127.0.0.1:8000/experiments/1 [200 OK, 365B, 3ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 200
@@ -58,14 +58,14 @@ UAV Swarm Experiments API
   √  Дата створення збережена, дата зміни не раніша
 
 └ Перевірити результат заміни
-  GET http://127.0.0.1:8000/experiments/4 [200 OK, 365B, 3ms]
+  GET http://127.0.0.1:8000/experiments/1 [200 OK, 365B, 2ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 200
   √  Сервер зберіг нові значення
 
 └ Частково змінити експеримент (PATCH)
-  PATCH http://127.0.0.1:8000/experiments/4 [200 OK, 365B, 3ms]
+  PATCH http://127.0.0.1:8000/experiments/1 [200 OK, 365B, 3ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 200
@@ -73,7 +73,7 @@ UAV Swarm Experiments API
   √  Тип n_drones — ціле число
 
 └ Запустити серію прогонів
-  POST http://127.0.0.1:8000/experiments/4/runs [201 Created, 420B, 6ms]
+  POST http://127.0.0.1:8000/experiments/1/runs [201 Created, 420B, 7ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 201
@@ -83,7 +83,7 @@ UAV Swarm Experiments API
   √  Середня кількість кроків порахована правильно
 
 └ Список експериментів зі стратегією greedy
-  GET http://127.0.0.1:8000/experiments?strategy=greedy&limit=20 [200 OK, 368B, 3ms]
+  GET http://127.0.0.1:8000/experiments?strategy=greedy&limit=20 [200 OK, 368B, 2ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 200
@@ -92,21 +92,21 @@ UAV Swarm Experiments API
   √  Наш експеримент є у списку й має статус finished
 
 └ Видалити експеримент
-  DELETE http://127.0.0.1:8000/experiments/4 [204 No Content, 101B, 1ms]
+  DELETE http://127.0.0.1:8000/experiments/1 [204 No Content, 101B, 2ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 204 No Content
   √  Тіло порожнє
 
 └ Перевірити видалення
-  GET http://127.0.0.1:8000/experiments/4 [404 Not Found, 187B, 2ms]
+  GET http://127.0.0.1:8000/experiments/1 [404 Not Found, 187B, 2ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 404
   √  Повідомлення називає експеримент
 
 └ Перевірити видалення результатів
-  GET http://127.0.0.1:8000/experiments/4/runs [404 Not Found, 187B, 2ms]
+  GET http://127.0.0.1:8000/experiments/1/runs [404 Not Found, 187B, 2ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 404
@@ -127,16 +127,16 @@ UAV Swarm Experiments API
   √  Помилки названо для полів n_drones і strategy
 
 └ Створення з назвою, що вже існує
-  POST http://127.0.0.1:8000/experiments [201 Created, 382B, 3ms]
+  POST http://127.0.0.1:8000/experiments [201 Created, 382B, 2ms]
   POST http://127.0.0.1:8000/experiments [409 Conflict, 226B, 2ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 409
   √  Повідомлення про конфлікт
-  DELETE http://127.0.0.1:8000/experiments/5 [204 No Content, 101B, 2ms]
+  DELETE http://127.0.0.1:8000/experiments/2 [204 No Content, 101B, 2ms]
 
 └ Зміна неіснуючого експерименту
-  PATCH http://127.0.0.1:8000/experiments/999999 [404 Not Found, 192B, 2ms]
+  PATCH http://127.0.0.1:8000/experiments/999999 [404 Not Found, 192B, 1ms]
   √  [усі запити] Заголовок X-API-Version = 1.0
   √  [усі запити] Час відповіді менший за 2 с
   √  Статус 404
@@ -154,9 +154,9 @@ UAV Swarm Experiments API
 ├─────────────────────────┼─────────────────┼─────────────────┤
 │              assertions │              81 │               0 │
 ├─────────────────────────┴─────────────────┴─────────────────┤
-│ total run duration: 1541ms                                  │
+│ total run duration: 1622ms                                  │
 ├─────────────────────────────────────────────────────────────┤
 │ total data received: 2.48kB (approx)                        │
 ├─────────────────────────────────────────────────────────────┤
-│ average response time: 3ms [min: 1ms, max: 14ms, s.d.: 2ms] │
+│ average response time: 4ms [min: 1ms, max: 43ms, s.d.: 9ms] │
 └─────────────────────────────────────────────────────────────┘
