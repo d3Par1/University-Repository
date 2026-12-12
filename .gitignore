@@ -164,3 +164,6 @@ clr_function_def.template
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# JMeter raw results (hundreds of MB; summary.csv is kept)
+Year-3/Semester-1/SoftwareEngineering/QA/PR9/results/
