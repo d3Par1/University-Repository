@@ -14,7 +14,7 @@
  11  згенерований код у gen/ відповідає граматикам (повторна генерація ANTLR4 дає ті самі файли).
 Тести 10-11 потребують Java та antlr-4.13.2-complete.jar (CLASSPATH або C:\\Javalib).
 """
-import contextlib, filecmp, glob, importlib.util, io, os, random, re, shutil, subprocess, sys, tempfile
+import contextlib, glob, importlib.util, io, os, random, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KP6 = os.path.dirname(HERE)
@@ -265,8 +265,10 @@ if __name__ == '__main__':
                             'KrokLexer.g4', 'KrokParser.g4'], cwd=os.path.join(KP6, 'grammar'), env=env,
                            capture_output=True)
         names = sorted(os.listdir(gdir)) if os.path.isdir(gdir) else []
+        # вміст порівнюється без урахування кінців рядків: git (core.autocrlf) зберігає gen/ з CRLF, ANTLR пише LF
+        body = lambda p: open(p, 'rb').read().replace(b'\r\n', b'\n')
         same = names == sorted(f for f in os.listdir(os.path.join(KP6, 'gen')) if not f.startswith('__')) and \
-            all(filecmp.cmp(os.path.join(gdir, f), os.path.join(KP6, 'gen', f), shallow=False) for f in names)
+            all(body(os.path.join(gdir, f)) == body(os.path.join(KP6, 'gen', f)) for f in names)
         check(11, 'gen/ = результат antlr4 -Dlanguage=Python3 -visitor ({0} файлів)'.format(len(names)), same, names)
     shutil.rmtree(tmp, ignore_errors=True)
 
