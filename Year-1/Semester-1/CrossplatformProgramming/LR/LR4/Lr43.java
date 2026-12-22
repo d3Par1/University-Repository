@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.*;
 
-public class Lr43Step {
+public class Lr43 {
     public static void main(String[] args) {
         StoreItemManager manager = new StoreItemManager();
         

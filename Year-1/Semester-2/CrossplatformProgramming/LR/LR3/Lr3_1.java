@@ -1,6 +1,5 @@
 // Лабораторна робота 3 - Завдання 1
 // TreeMap: отримання відображення ключ-значення з найбільшим ключем, строго меншим за даний
-// Автор: Студент , прізвище Step
 // Варіант 16
 
 import java.util.*;
@@ -308,7 +307,7 @@ public class Lr3_1 {
     public static void main(String[] args) {
         System.out.println("=== Лабораторна робота 3 - Завдання 1 ===");
         System.out.println("TreeMap: пошук найбільшого ключа, строго меншого за даний");
-        System.out.println("Студент , прізвище Step, варіант 16\n");
+        System.out.println("Варіант 16\n");
 
         Lr3_1 program = new Lr3_1();
 

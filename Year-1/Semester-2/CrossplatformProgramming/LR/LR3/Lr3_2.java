@@ -1,6 +1,5 @@
 // Лабораторна робота 3 - Завдання 2
 // HashSet: додавання зазначеного елемента в кінець HashSet
-// Автор: Студент , прізвище Step
 // Варіант 16
 
 import java.util.*;
@@ -389,7 +388,7 @@ public class Lr3_2 {
     public static void main(String[] args) {
         System.out.println("=== Лабораторна робота 3 - Завдання 2 ===");
         System.out.println("HashSet: додавання зазначеного елемента");
-        System.out.println("Студент , прізвище Step, варіант 16\n");
+        System.out.println("Варіант 16\n");
 
         Lr3_2 program = new Lr3_2();
 

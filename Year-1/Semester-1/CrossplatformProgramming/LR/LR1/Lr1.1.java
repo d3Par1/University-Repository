@@ -57,7 +57,7 @@ class Triangle {
     }
 }
 
-public class Lr11Step {
+public class Lr11 {
     public static void main(String[] args) {
         Triangle t1 = new Triangle(0, 0, 3, 0, 3, 4);
         Triangle t2 = new Triangle(0, 0, 3, 0, 3, 4);

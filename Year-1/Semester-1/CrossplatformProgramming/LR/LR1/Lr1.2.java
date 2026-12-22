@@ -54,7 +54,7 @@ class BroodyHen extends Hen {
     }
 }
 
-public class Lr12Step {
+public class Lr12 {
     public static void main(String[] args) {
         Cuckoo cuckoo = new Cuckoo();
         Hen hen = new Hen();

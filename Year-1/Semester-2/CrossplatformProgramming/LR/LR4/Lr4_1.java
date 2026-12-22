@@ -1,6 +1,5 @@
 // Лабораторна робота 4 - Завдання 1
 // Клас для зберігання даних про співробітників у LinkedHashSet
-// Автор: Студент , прізвище Step
 // Варіант 16
 
 import java.util.*;
@@ -293,7 +292,7 @@ public class Lr4_1 {
         try (PrintWriter writer = new PrintWriter(new FileWriter(filename))) {
             writer.println("=== ЗВІТ ПО СПІВРОБІТНИКАХ ===");
             writer.println("Дата створення: " + new SimpleDateFormat("dd.MM.yyyy HH:mm:ss").format(new Date()));
-            writer.println("Студент: , прізвище Step, варіант 16");
+            writer.println("Варіант 16");
             writer.println();
 
             writer.println("ПОЧАТКОВІ ДАНІ:");
@@ -468,7 +467,7 @@ public class Lr4_1 {
     public static void main(String[] args) {
         System.out.println("=== Лабораторна робота 4 - Завдання 1 ===");
         System.out.println("LinkedHashSet: управління співробітниками");
-        System.out.println("Студент , прізвище Step, варіант 16\n");
+        System.out.println("Варіант 16\n");
 
         Lr4_1 program = new Lr4_1();
 

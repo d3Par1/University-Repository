@@ -1,6 +1,5 @@
 // Лабораторна робота 4 - Завдання 3
 // TreeMap: система управління товарами в магазині з перевіркою унікальності
-// Автор: Студент , прізвище Step
 // Варіант 16
 
 import java.util.*;
@@ -399,7 +398,7 @@ public class Lr4_3 {
         try (PrintWriter writer = new PrintWriter(new FileWriter(filename))) {
             writer.println("=== КАТАЛОГ ТОВАРІВ МАГАЗИНУ ===");
             writer.println("Дата створення: " + new SimpleDateFormat("dd.MM.yyyy HH:mm:ss").format(new Date()));
-            writer.println("Студент: , прізвище Step, варіант 16");
+            writer.println("Варіант 16");
             writer.println();
 
             writer.println("ПОЧАТКОВІ ДАНІ:");
@@ -632,7 +631,7 @@ public class Lr4_3 {
     public static void main(String[] args) {
         System.out.println("=== Лабораторна робота 4 - Завдання 3 ===");
         System.out.println("TreeMap: система управління товарами в магазині");
-        System.out.println("Студент , прізвище Step, варіант 16\n");
+        System.out.println("Варіант 16\n");
 
         Lr4_3 program = new Lr4_3();
 

@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Lr33Step {
+public class Lr33 {
     public static void main(String[] args) {
         TreeSet<String> colorSet = new TreeSet<>();
 

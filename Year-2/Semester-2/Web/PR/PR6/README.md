@@ -2,7 +2,6 @@
 
 **Курс:** Основи Веб-програмування
 **Варіант:** 15 — Портал керування тепловими насосами житлового комплексу
-**Група:** 
 **Семестр:** 2-й, 2025/26 н.р.
 
 ## Опис
@@ -74,7 +73,6 @@ PR6/
 ├── views/                       — EJS-шаблони (login, register, dashboard)
 ├── public/                      — styles.css, login.js, register.js, dashboard.js
 ├── data/heatpump.db             — SQLite БД (створюється під час запуску)
-├── ZVIT_PR6.md                  — повний звіт
 └── README.md
 ```
 

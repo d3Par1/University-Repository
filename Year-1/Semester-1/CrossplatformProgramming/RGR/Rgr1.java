@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-public class Rgr1Step {
+public class Rgr1 {
     // Кількість вершин у графі
     private static final int V = 8;
 

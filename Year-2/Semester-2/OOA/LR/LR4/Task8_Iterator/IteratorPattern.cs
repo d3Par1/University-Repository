@@ -103,7 +103,7 @@ public static class IteratorDemo
             .Add(new Employee("Гриценко Ю.",  "Аналітик",      false));
 
         var team = new ProjectTeam("Apollo")
-            .Assign(new Employee("d3Par1","Розробник",     true))
+            .Assign(new Employee("Іваненко І.","Розробник",     true))
             .Assign(new Employee("Шевченко М.", "Дизайнер",      true))
             .Assign(new Employee("Лиман Т.",    "Менеджер",      true));
 

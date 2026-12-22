@@ -1,6 +1,5 @@
 // Лабораторна робота 3 - Завдання 3
 // TreeSet: створення нового TreeSet, додавання кольорів і виведення
-// Автор: Студент , прізвище Step
 // Варіант 16
 
 import java.util.*;
@@ -477,7 +476,7 @@ public class Lr3_3 {
     public static void main(String[] args) {
         System.out.println("=== Лабораторна робота 3 - Завдання 3 ===");
         System.out.println("TreeSet: створення нового TreeSet з кольорами");
-        System.out.println("Студент , прізвище Step, варіант 16\n");
+        System.out.println("Варіант 16\n");
 
         Lr3_3 program = new Lr3_3();
 

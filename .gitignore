@@ -167,3 +167,8 @@ Desktop.ini
 
 # JMeter raw results (hundreds of MB; summary.csv is kept)
 Year-3/Semester-1/SoftwareEngineering/QA/PR9/results/
+
+# Reports stay outside the repository: only tasks and answers here
+*.docx
+*.pdf
+*.xlsx

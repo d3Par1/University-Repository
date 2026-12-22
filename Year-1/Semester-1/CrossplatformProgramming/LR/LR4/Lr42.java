@@ -3,7 +3,7 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.*;
 
-public class Lr42Step{
+public class Lr42{
     public static void main(String[] args) {
         OrderManager manager = new OrderManager();
         

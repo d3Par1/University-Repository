@@ -1,7 +1,5 @@
 # Лабораторна робота №9
 
-**Студент:** d3Par1
-**Група:** 
 **Варіант:** 15
 
 ## Тема
@@ -69,7 +67,7 @@ UNIX зберігає **три** UID на процес:
 
 Аналогічно для GID. Плюс — **supplementary groups** (до 65536 шт.), які створюються при login через `initgroups()`.
 
-`getresuid()`/`getresgid()` показує всі три зразу. У виводі видно мою групову мембершип: 8 груп (adm, cdrom, sudo, dip, plugdev, users, nazar, docker).
+`getresuid()`/`getresgid()` показує всі три зразу. У виводі видно мою групову мембершип: 8 груп (adm, cdrom, sudo, dip, plugdev, users, user, docker).
 
 ### Задача 9.5 — Поведінка `chmod` на різних масках
 

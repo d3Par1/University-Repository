@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Lr32Step{
+public class Lr32{
     public static void main(String[] args) {
         Set<String> hashSet = new HashSet<>();
 

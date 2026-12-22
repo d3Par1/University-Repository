@@ -4,7 +4,6 @@
 [![lab2-docker](https://github.com/d3Par1/devops-lab1/actions/workflows/lab2-docker.yml/badge.svg)](https://github.com/d3Par1/devops-lab1/actions/workflows/lab2-docker.yml)
 
 Лабораторні роботи № 1 і № 2 з дисципліни «Технології DevOps».
-Виконав: d3Par1, № 14 у списку групи.
 
 ## ЛР2: контейнеризація (`lab2-docker/`)
 

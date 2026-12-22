@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.*;
 
-public class Lr41Step {
+public class Lr41 {
     public static void main(String[] args) {
         EmployeeManager manager = new EmployeeManager();
 

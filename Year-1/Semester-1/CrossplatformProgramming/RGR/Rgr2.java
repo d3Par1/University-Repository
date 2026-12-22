@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-public class Rgr2Step {
+public class Rgr2 {
     // Функція для генерації випадкового 4-значного числа з різними цифрами
     private static int generateRandomNumber() {
         List<Integer> digits = new ArrayList<>(Arrays.asList(0, 1, 2, 3, 4, 5, 6, 7, 8, 9));

@@ -122,7 +122,7 @@ public static class FacadeDemo
             PromoCode:       "SUMMER10",
             CardNumber:      "4111 1111 1111 1111",
             ShippingAddress: "м. Київ, вул. Перемоги, 37",
-            CustomerEmail:   "client@kpi.ua");
+            CustomerEmail:   "client@example.com");
 
         var result = facade.PlaceOrder(order);
 

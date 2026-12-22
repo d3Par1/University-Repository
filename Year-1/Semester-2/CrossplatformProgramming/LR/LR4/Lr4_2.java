@@ -1,6 +1,5 @@
 // Лабораторна робота 4 - Завдання 2
 // Map: зберігання замовлень з продуктами
-// Автор: Студент , прізвище Step
 // Варіант 16
 
 import java.util.*;
@@ -457,7 +456,7 @@ public class Lr4_2 {
         try (PrintWriter writer = new PrintWriter(new FileWriter(filename))) {
             writer.println("=== ЗВІТ ПО ЗАМОВЛЕННЯХ ===");
             writer.println("Дата створення: " + new SimpleDateFormat("dd.MM.yyyy HH:mm:ss").format(new Date()));
-            writer.println("Студент: , прізвище Step, варіант 16");
+            writer.println("Варіант 16");
             writer.println();
 
             writer.println("ПОЧАТКОВІ ДАНІ:");
@@ -651,7 +650,7 @@ public class Lr4_2 {
     public static void main(String[] args) {
         System.out.println("=== Лабораторна робота 4 - Завдання 2 ===");
         System.out.println("Map: система управління замовленнями з продуктами");
-        System.out.println("Студент , прізвище Step, варіант 16\n");
+        System.out.println("Варіант 16\n");
 
         Lr4_2 program = new Lr4_2();
 
